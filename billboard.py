@@ -10,7 +10,7 @@ import requests
 
 """billboard.py: Unofficial Python API for accessing music charts from Billboard.com."""
 
-__author__     = "Allen Guo"
+__author__     = "Allen Duo"
 __license__    = "MIT"
 __maintainer__ = "Allen Guo"
 __email__      = "guoguo12@gmail.com"
